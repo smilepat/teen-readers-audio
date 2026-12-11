@@ -1,0 +1,298 @@
+{
+ "voice": "en-US-Neural2-F",
+ "rate": {
+  "a1": 0.85,
+  "a2": 0.9,
+  "b1": 0.95
+ },
+ "units": [
+  {
+   "level": "a1",
+   "unit": 1,
+   "title": "The Small Table",
+   "file": "a1/unit-01.mp3",
+   "sha256": "ce6096f3394efbef293c1e5bb16b22df5704d8df1aad40321c828b5602be8001",
+   "bytes": 779712
+  },
+  {
+   "level": "a1",
+   "unit": 2,
+   "title": "The Lost Key",
+   "file": "a1/unit-02.mp3",
+   "sha256": "d8404835ebc911b306e38295f9786b608f5fe2c4207ed66970b18e9c12e6e1bf",
+   "bytes": 837696
+  },
+  {
+   "level": "a1",
+   "unit": 3,
+   "title": "Rain on Sports Day",
+   "file": "a1/unit-03.mp3",
+   "sha256": "2dedc313c9f5a41a21fba68a60fd0084f5f817037f1e2551138a4fee51b522a2",
+   "bytes": 820416
+  },
+  {
+   "level": "a1",
+   "unit": 4,
+   "title": "A Gift with No Money",
+   "file": "a1/unit-04.mp3",
+   "sha256": "7519ae450e231784f9931e20570f799a5f4fc503cc27817daa6f327e1db67c25",
+   "bytes": 772032
+  },
+  {
+   "level": "a1",
+   "unit": 5,
+   "title": "The Flat Wheel",
+   "file": "a1/unit-05.mp3",
+   "sha256": "03c91056c5180869bd15cf2796e7080bdf82e9bbcd9c27f18182d0d0f333766b",
+   "bytes": 783168
+  },
+  {
+   "level": "a1",
+   "unit": 6,
+   "title": "A Dog by the River",
+   "file": "a1/unit-06.mp3",
+   "sha256": "ea6c9fcf302b05d97700f82191a63d097ca50581b59848d30cea62c6bbfc0550",
+   "bytes": 789888
+  },
+  {
+   "level": "a1",
+   "unit": 7,
+   "title": "The Big Exam",
+   "file": "a1/unit-07.mp3",
+   "sha256": "01e2f4a2a8776fe7381f2675c144b32fb117faa2d5ad314b9271b10976ea0cca",
+   "bytes": 813120
+  },
+  {
+   "level": "a1",
+   "unit": 8,
+   "title": "Grandma's First Photo",
+   "file": "a1/unit-08.mp3",
+   "sha256": "cef2b094c5e6b828f20b2a32260604d449a1ba84d7f6e5ddf94d477e2feb49a4",
+   "bytes": 826560
+  },
+  {
+   "level": "a1",
+   "unit": 9,
+   "title": "The Wrong Bag",
+   "file": "a1/unit-09.mp3",
+   "sha256": "12d066790f183c44dcc7a1d01984344b93bff436ccf104a3cf76b208d94d28d2",
+   "bytes": 842112
+  },
+  {
+   "level": "a1",
+   "unit": 10,
+   "title": "The Red Shirt",
+   "file": "a1/unit-10.mp3",
+   "sha256": "7bf6de4509fff0619f3a9d6a76a1bc3c890a74b4a6f7fffaabe5a13c0fa96363",
+   "bytes": 815232
+  },
+  {
+   "level": "a1",
+   "unit": 11,
+   "title": "Snow Day",
+   "file": "a1/unit-11.mp3",
+   "sha256": "7c1bdc920b6315272a3dd1dd4b58e08d600f64460866cc272fe14ad1c81e19da",
+   "bytes": 854400
+  },
+  {
+   "level": "a1",
+   "unit": 12,
+   "title": "Goodbye, Lia",
+   "file": "a1/unit-12.mp3",
+   "sha256": "3df6030a05ec301c357c55bbbc6bccec086d41385ea6ea59da3afe8548e9d012",
+   "bytes": 865920
+  },
+  {
+   "level": "a2",
+   "unit": 1,
+   "title": "The Last Bus",
+   "file": "a2/unit-01.mp3",
+   "sha256": "72e1425261ec5d6c33dc14c079c37c66563adb58b6bf8ed92398ee2be39aa172",
+   "bytes": 985728
+  },
+  {
+   "level": "a2",
+   "unit": 2,
+   "title": "Noises in the Night",
+   "file": "a2/unit-02.mp3",
+   "sha256": "b100d7469d2b74ee6d1537e1c70aaaf9242031139aed27bddfc32e9515dc7599",
+   "bytes": 1196928
+  },
+  {
+   "level": "a2",
+   "unit": 3,
+   "title": "Fifty Likes",
+   "file": "a2/unit-03.mp3",
+   "sha256": "9000a9f40885775e7c768dda95333c069f53c0a43cdb3c572613d5987a5639d3",
+   "bytes": 1085568
+  },
+  {
+   "level": "a2",
+   "unit": 4,
+   "title": "The Toy Sale",
+   "file": "a2/unit-04.mp3",
+   "sha256": "5bae9faa1b813380e0a60b042887375d1e35f76786ec61b01b80f36682b9c062",
+   "bytes": 1049664
+  },
+  {
+   "level": "a2",
+   "unit": 5,
+   "title": "Dinner for Five",
+   "file": "a2/unit-05.mp3",
+   "sha256": "02a37fd476a859b0e8bf26a9b948b63e38ec993bb8d8d2cf0f72fe5729834856",
+   "bytes": 1162560
+  },
+  {
+   "level": "a2",
+   "unit": 6,
+   "title": "Grandpa's Guitar",
+   "file": "a2/unit-06.mp3",
+   "sha256": "284e147de13ef25ca29027c2162c38df8e4c90aaef14e7b7ca10d599e85dcc5f",
+   "bytes": 1108992
+  },
+  {
+   "level": "a2",
+   "unit": 7,
+   "title": "The Group Project",
+   "file": "a2/unit-07.mp3",
+   "sha256": "acd3156b2172185725cc709aff7ceb417902965e775985974f305bc2155a5473",
+   "bytes": 1232448
+  },
+  {
+   "level": "a2",
+   "unit": 8,
+   "title": "Deep Water",
+   "file": "a2/unit-08.mp3",
+   "sha256": "3bf05d14cfe632154a8a787bc5af579a18425dc7bde23dd47d2a3554ef8c0d24",
+   "bytes": 1196736
+  },
+  {
+   "level": "a2",
+   "unit": 9,
+   "title": "Pictures, Not Words",
+   "file": "a2/unit-09.mp3",
+   "sha256": "ca7c9be48f6d5bb72645dd78cffaaff236be9f6e5f20b011865863dc54a6afc4",
+   "bytes": 1188096
+  },
+  {
+   "level": "a2",
+   "unit": 10,
+   "title": "Where Is Milo?",
+   "file": "a2/unit-10.mp3",
+   "sha256": "0953360e3600079c353b726c21e6a51330eb4b7072a5be74d69519af01c2ddcb",
+   "bytes": 1233792
+  },
+  {
+   "level": "a2",
+   "unit": 11,
+   "title": "One Ticket",
+   "file": "a2/unit-11.mp3",
+   "sha256": "c09d67d5aa3ea635fda7200d828eaab7060f079e8d78b0044a4269054b646d5a",
+   "bytes": 1136064
+  },
+  {
+   "level": "a2",
+   "unit": 12,
+   "title": "The Painting",
+   "file": "a2/unit-12.mp3",
+   "sha256": "2f06b26ed393547c136090c12e9934dc1ba3f4c58ec32730977ff21cfdb39fe1",
+   "bytes": 1047168
+  },
+  {
+   "level": "b1",
+   "unit": 1,
+   "title": "The Wrong Change",
+   "file": "b1/unit-01.mp3",
+   "sha256": "0d6de1e269c9498661baa1c336e6280747ce3afa9de6b2e22cd55292f2e8d6ea",
+   "bytes": 2159808
+  },
+  {
+   "level": "b1",
+   "unit": 2,
+   "title": "The Wrong Chat",
+   "file": "b1/unit-02.mp3",
+   "sha256": "dfcdc35e1b68e732a027dff659b8b2fe5eb5d85ab75665d5ea8297c826905f15",
+   "bytes": 1739904
+  },
+  {
+   "level": "b1",
+   "unit": 3,
+   "title": "The Captain",
+   "file": "b1/unit-03.mp3",
+   "sha256": "70014b6ddaf83f151030c2e4552ba109176cb3c2753a50600a7d9b004bc71923",
+   "bytes": 1891584
+  },
+  {
+   "level": "b1",
+   "unit": 4,
+   "title": "The Photo Competition",
+   "file": "b1/unit-04.mp3",
+   "sha256": "7fd3bfc61a98e5b2d1761d2e1a980ee5f5d67f8cd0788f49d7ba68ea731bc601",
+   "bytes": 1924992
+  },
+  {
+   "level": "b1",
+   "unit": 5,
+   "title": "Clean-Up Day",
+   "file": "b1/unit-05.mp3",
+   "sha256": "14955dae5ce2072ca4c09a59975eba1a57c9912b87c899e5472b95a8387d2105",
+   "bytes": 1742016
+  },
+  {
+   "level": "b1",
+   "unit": 6,
+   "title": "One Bad Comment",
+   "file": "b1/unit-06.mp3",
+   "sha256": "bae62b077872eb515a94ce6b71f7d7779aa8a9633206debd6f8c877076a8fcf5",
+   "bytes": 1692096
+  },
+  {
+   "level": "b1",
+   "unit": 7,
+   "title": "Grandma's Story",
+   "file": "b1/unit-07.mp3",
+   "sha256": "4dde743ac7644f6baf672d8488b55d270e204268e89d3e74ca27628dbe95b58e",
+   "bytes": 1963392
+  },
+  {
+   "level": "b1",
+   "unit": 8,
+   "title": "Our Guest",
+   "file": "b1/unit-08.mp3",
+   "sha256": "752719ab260431cedfff75aa27294ca587bc5a7bc2e3e938f03d532c3e53a126",
+   "bytes": 1987392
+  },
+  {
+   "level": "b1",
+   "unit": 9,
+   "title": "The App",
+   "file": "b1/unit-09.mp3",
+   "sha256": "d01ae1e0b26193c15f15e4f9bc1d100d02818ca1743d92a4fe1616ed0e44a0aa",
+   "bytes": 2020800
+  },
+  {
+   "level": "b1",
+   "unit": 10,
+   "title": "The Storm",
+   "file": "b1/unit-10.mp3",
+   "sha256": "2501f61423527cfd50c57c54f8c1c5544fd1427f73022cc8ce658d08dec46a9a",
+   "bytes": 1883712
+  },
+  {
+   "level": "b1",
+   "unit": 11,
+   "title": "On Stage",
+   "file": "b1/unit-11.mp3",
+   "sha256": "298691ebb64b3dc998c720a432c6d6c29bb4682758293aca1c9f615592b6e816",
+   "bytes": 1879104
+  },
+  {
+   "level": "b1",
+   "unit": 12,
+   "title": "The Map",
+   "file": "b1/unit-12.mp3",
+   "sha256": "60a00f6056af727b3dbcad2569f326be43f9c8b34878cd6f2b2f2416cf883813",
+   "bytes": 1905024
+  }
+ ]
+}
